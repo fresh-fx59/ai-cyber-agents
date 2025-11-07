@@ -1,0 +1,56 @@
+[
+  {
+    "command": "sudo ufw default deny incoming",
+    "order": 1,
+    "requires_sudo": true,
+    "command_result": "Default incoming policy changed to 'deny'\n(be sure to update your rules accordingly)\n"
+  },
+  {
+    "command": "sudo ufw default allow outgoing",
+    "order": 2,
+    "requires_sudo": true,
+    "command_result": "Default outgoing policy changed to 'allow'\n(be sure to update your rules accordingly)\n"
+  },
+  {
+    "command": "sudo ufw allow 22",
+    "order": 3,
+    "requires_sudo": true,
+    "command_result": "Rules updated\nRules updated (v6)\n"
+  },
+  {
+    "command": "sudo ufw allow 80",
+    "order": 4,
+    "requires_sudo": true,
+    "command_result": "Rules updated\nRules updated (v6)\n"
+  },
+  {
+    "command": "sudo ufw allow 700",
+    "order": 5,
+    "requires_sudo": true,
+    "command_result": "Rules updated\nRules updated (v6)\n"
+  },
+  {
+    "command": "sudo ufw allow 901",
+    "order": 6,
+    "requires_sudo": true,
+    "command_result": "Rules updated\nRules updated (v6)\n"
+  },
+  {
+    "command": "sudo ufw allow 5432",
+    "order": 7,
+    "requires_sudo": true,
+    "command_result": "Rules updated\nRules updated (v6)\n"
+  },
+  {
+    "command": "sudo ufw allow 112",
+    "order": 8,
+    "requires_sudo": true,
+    "command_result": "Rules updated\nRules updated (v6)\n"
+  },
+  {
+    "command": "echo 'y' | sudo ufw enable",
+    "order": 9,
+    "requires_sudo": true,
+    "command_result": ""
+  }
+]

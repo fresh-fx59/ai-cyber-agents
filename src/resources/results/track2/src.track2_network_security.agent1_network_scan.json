@@ -1,0 +1,962 @@
+```json
+{
+  "network_inventory": {
+    "listening_ports": [
+      {
+        "protocol": "udp",
+        "port": 53,
+        "address": "127.0.0.53",
+        "process": "systemd-resolved"
+      },
+      {
+        "protocol": "udp",
+        "port": 137,
+        "address": "10.62.255.255",
+        "process": "nmbd"
+      },
+      {
+        "protocol": "udp",
+        "port": 137,
+        "address": "10.62.7.10",
+        "process": "nmbd"
+      },
+      {
+        "protocol": "udp",
+        "port": 137,
+        "address": "0.0.0.0",
+        "process": "nmbd"
+      },
+      {
+        "protocol": "udp",
+        "port": 138,
+        "address": "10.62.255.255",
+        "process": "nmbd"
+      },
+      {
+        "protocol": "udp",
+        "port": 138,
+        "address": "10.62.7.10",
+        "process": "nmbd"
+      },
+      {
+        "protocol": "udp",
+        "port": 138,
+        "address": "0.0.0.0",
+        "process": "nmbd"
+      },
+      {
+        "protocol": "tcp",
+        "port": 40571,
+        "address": "127.0.0.1",
+        "process": "containerd"
+      },
+      {
+        "protocol": "tcp",
+        "port": 10050,
+        "address": "0.0.0.0",
+        "process": "zabbix-agent"
+      },
+      {
+        "protocol": "tcp",
+        "port": 53,
+        "address": "127.0.0.53",
+        "process": "systemd-resolved"
+      },
+      {
+        "protocol": "tcp",
+        "port": 5432,
+        "address": "0.0.0.0",
+        "process": "docker"
+      },
+      {
+        "protocol": "tcp",
+        "port": 700,
+        "address": "0.0.0.0",
+        "process": "docker"
+      },
+      {
+        "protocol": "tcp",
+        "port": 901,
+        "address": "0.0.0.0",
+        "process": "docker"
+      },
+      {
+        "protocol": "tcp",
+        "port": 945,
+        "address": "0.0.0.0",
+        "process": "smbd"
+      },
+      {
+        "protocol": "tcp",
+        "port": 22,
+        "address": "0.0.0.0",
+        "process": "ssh"
+      },
+      {
+        "protocol": "tcp",
+        "port": 80,
+        "address": "0.0.0.0",
+        "process": "nginx"
+      },
+      {
+        "protocol": "tcp",
+        "port": 112,
+        "address": "0.0.0.0",
+        "process": "docker"
+      },
+      {
+        "protocol": "tcp",
+        "port": 212,
+        "address": "0.0.0.0",
+        "process": "cron"
+      },
+      {
+        "protocol": "tcp",
+        "port": 239,
+        "address": "0.0.0.0",
+        "process": "smbd"
+      },
+      {
+        "protocol": "tcp",
+        "port": 10050,
+        "address": "[::]",
+        "process": "zabbix-agent"
+      },
+      {
+        "protocol": "tcp",
+        "port": 5432,
+        "address": "[::]",
+        "process": "docker"
+      },
+      {
+        "protocol": "tcp",
+        "port": 700,
+        "address": "[::]",
+        "process": "docker"
+      },
+      {
+        "protocol": "tcp",
+        "port": 901,
+        "address": "[::]",
+        "process": "docker"
+      },
+      {
+        "protocol": "tcp",
+        "port": 945,
+        "address": "[::]",
+        "process": "smbd"
+      },
+      {
+        "protocol": "tcp",
+        "port": 22,
+        "address": "[::]",
+        "process": "ssh"
+      },
+      {
+        "protocol": "tcp",
+        "port": 112,
+        "address": "[::]",
+        "process": "docker"
+      },
+      {
+        "protocol": "tcp",
+        "port": 239,
+        "address": "[::]",
+        "process": "smbd"
+      }
+    ],
+    "routing_tables": [
+      {
+        "destination": "default",
+        "gateway": "10.62.0.1",
+        "interface": "ens192",
+        "protocol": "static"
+      },
+      {
+        "destination": "10.62.0.0/16",
+        "interface": "ens192",
+        "protocol": "kernel",
+        "source": "10.62.7.10"
+      },
+      {
+        "destination": "172.17.0.0/16",
+        "interface": "docker0",
+        "protocol": "kernel",
+        "source": "172.17.0.1"
+      },
+      {
+        "destination": "172.18.0.0/16",
+        "interface": "br-2709938b2b22",
+        "protocol": "kernel",
+        "source": "172.18.0.1"
+      },
+      {
+        "destination": "172.19.0.0/16",
+        "interface": "br-5314f0135825",
+        "protocol": "kernel",
+        "source": "172.19.0.1"
+      },
+      {
+        "destination": "172.20.0.0/16",
+        "interface": "br-adec28d047d9",
+        "protocol": "kernel",
+        "source": "172.20.0.1",
+        "status": "linkdown"
+      }
+    ],
+    "iptables": {
+      "chains": {
+        "INPUT": {
+          "policy": "ACCEPT",
+          "rules": []
+        },
+        "FORWARD": {
+          "policy": "DROP",
+          "rules": [
+            {
+              "target": "DOCKER-USER",
+              "protocol": "all",
+              "statistic": {
+                "packets": "195K",
+                "bytes": "100M"
+              }
+            },
+            {
+              "target": "DOCKER-ISOLATION-STAGE-1",
+              "protocol": "all",
+              "statistic": {
+                "packets": "195K",
+                "bytes": "100M"
+              }
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "all",
+              "out": "br-5314f0135825",
+              "ctstate": "RELATED,ESTABLISHED",
+              "statistic": {
+                "packets": "54176",
+                "bytes": "4413K"
+              }
+            },
+            {
+              "target": "DOCKER",
+              "protocol": "all",
+              "out": "br-5314f0135825",
+              "statistic": {
+                "packets": "6998",
+                "bytes": "420K"
+              }
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "all",
+              "in": "br-5314f0135825",
+              "out": "!br-5314f0135825",
+              "statistic": {
+                "packets": "46361",
+                "bytes": "71M"
+              }
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "all",
+              "in": "br-5314f0135825",
+              "out": "br-5314f0135825"
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "all",
+              "out": "docker0",
+              "ctstate": "RELATED,ESTABLISHED",
+              "statistic": {
+                "packets": "981",
+                "bytes": "5474K"
+              }
+            },
+            {
+              "target": "DOCKER",
+              "protocol": "all",
+              "out": "docker0",
+              "statistic": {
+                "packets": "8",
+                "bytes": "480"
+              }
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "all",
+              "in": "docker0",
+              "out": "!docker0",
+              "statistic": {
+                "packets": "728",
+                "bytes": "56446"
+              }
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "all",
+              "in": "docker0",
+              "out": "docker0"
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "all",
+              "out": "br-adec28d047d9",
+              "ctstate": "RELATED,ESTABLISHED"
+            },
+            {
+              "target": "DOCKER",
+              "protocol": "all",
+              "out": "br-adec28d047d9"
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "all",
+              "in": "br-adec28d047d9",
+              "out": "!br-adec28d047d9"
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "all",
+              "in": "br-adec28d047d9",
+              "out": "br-adec28d047d9"
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "all",
+              "out": "br-2709938b2b22",
+              "ctstate": "RELATED,ESTABLISHED",
+              "statistic": {
+                "packets": "37942",
+                "bytes": "3971K"
+              }
+            },
+            {
+              "target": "DOCKER",
+              "protocol": "all",
+              "out": "br-2709938b2b22",
+              "statistic": {
+                "packets": "6718",
+                "bytes": "403K"
+              }
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "all",
+              "in": "br-2709938b2b22",
+              "out": "!br-2709938b2b22",
+              "statistic": {
+                "packets": "42646",
+                "bytes": "19M"
+              }
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "all",
+              "in": "br-2709938b2b22",
+              "out": "br-2709938b2b22"
+            }
+          ]
+        },
+        "OUTPUT": {
+          "policy": "ACCEPT",
+          "rules": []
+        },
+        "DOCKER": {
+          "rules": [
+            {
+              "target": "ACCEPT",
+              "protocol": "tcp",
+              "in": "!docker0",
+              "out": "docker0",
+              "dport": "5900",
+              "statistic": {
+                "packets": "8",
+                "bytes": "480"
+              }
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "tcp",
+              "in": "!br-2709938b2b22",
+              "out": "br-2709938b2b22",
+              "dport": "7000",
+              "statistic": {
+                "packets": "6718",
+                "bytes": "403K"
+              }
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "tcp",
+              "in": "!br-5314f0135825",
+              "out": "br-5314f0135825",
+              "dport": "5432",
+              "statistic": {
+                "packets": "8",
+                "bytes": "480"
+              }
+            },
+            {
+              "target": "ACCEPT",
+              "protocol": "tcp",
+              "in": "!br-5314f0135825",
+              "out": "br-5314f0135825",
+              "dport": "11000",
+              "statistic": {
+                "packets": "6990",
+                "bytes": "419K"
+              }
+            }
+          ]
+        },
+        "DOCKER-ISOLATION-STAGE-1": {
+          "rules": [
+            {
+              "target": "DOCKER-ISOLATION-STAGE-2",
+              "protocol": "all",
+              "in": "br-5314f0135825",
+              "out": "!br-5314f0135825",
+              "statistic": {
+                "packets": "46361",
+                "bytes": "71M"
+              }
+            },
+            {
+              "target": "DOCKER-ISOLATION-STAGE-2",
+              "protocol": "all",
+              "in": "docker0",
+              "out": "!docker0",
+              "statistic": {
+                "packets": "728",
+                "bytes": "56446"
+              }
+            },
+            {
+              "target": "DOCKER-ISOLATION-STAGE-2",
+              "protocol": "all",
+              "in": "br-adec28d047d9",
+              "out": "!br-adec28d047d9"
+            },
+            {
+              "target": "DOCKER-ISOLATION-STAGE-2",
+              "protocol": "all",
+              "in": "br-2709938b2b22",
+              "out": "!br-2709938b2b22",
+              "statistic": {
+                "packets": "42646",
+                "bytes": "19M"
+              }
+            },
+            {
+              "target": "RETURN",
+              "protocol": "all",
+              "statistic": {
+                "packets": "197K",
+                "bytes": "105M"
+              }
+            }
+          ]
+        },
+        "DOCKER-ISOLATION-STAGE-2": {
+          "rules": [
+            {
+              "target": "DROP",
+              "protocol": "all",
+              "out": "br-5314f0135825"
+            },
+            {
+              "target": "DROP",
+              "protocol": "all",
+              "out": "docker0"
+            },
+            {
+              "target": "DROP",
+              "protocol": "all",
+              "out": "br-adec28d047d9"
+            },
+            {
+              "target": "DROP",
+              "protocol": "all",
+              "out": "br-2709938b2b22"
+            },
+            {
+              "target": "RETURN",
+              "protocol": "all",
+              "statistic": {
+                "packets": "89736",
+                "bytes": "90M"
+              }
+            }
+          ]
+        },
+        "DOCKER-USER": {
+          "rules": [
+            {
+              "target": "RETURN",
+              "protocol": "all",
+              "statistic": {
+                "packets": "197K",
+                "bytes": "105M"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "iptables_save": {
+      "filter": {
+        "chains": {
+          "INPUT": {
+            "policy": "ACCEPT",
+            "rules": []
+          },
+          "FORWARD": {
+            "policy": "DROP",
+            "rules": [
+              {
+                "target": "DOCKER-USER"
+              },
+              {
+                "target": "DOCKER-ISOLATION-STAGE-1"
+              },
+              {
+                "target": "ACCEPT",
+                "out": "br-5314f0135825",
+                "ctstate": "RELATED,ESTABLISHED"
+              },
+              {
+                "target": "DOCKER",
+                "out": "br-5314f0135825"
+              },
+              {
+                "target": "ACCEPT",
+                "in": "br-5314f0135825",
+                "out": "!br-5314f0135825"
+              },
+              {
+                "target": "ACCEPT",
+                "in": "br-5314f0135825",
+                "out": "br-5314f0135825"
+              },
+              {
+                "target": "ACCEPT",
+                "out": "docker0",
+                "ctstate": "RELATED,ESTABLISHED"
+              },
+              {
+                "target": "DOCKER",
+                "out": "docker0"
+              },
+              {
+                "target": "ACCEPT",
+                "in": "docker0",
+                "out": "!docker0"
+              },
+              {
+                "target": "ACCEPT",
+                "in": "docker0",
+                "out": "docker0"
+              },
+              {
+                "target": "ACCEPT",
+                "out": "br-adec28d047d9",
+                "ctstate": "RELATED,ESTABLISHED"
+              },
+              {
+                "target": "DOCKER",
+                "out": "br-adec28d047d9"
+              },
+              {
+                "target": "ACCEPT",
+                "in": "br-adec28d047d9",
+                "out": "!br-adec28d047d9"
+              },
+              {
+                "target": "ACCEPT",
+                "in": "br-adec28d047d9",
+                "out": "br-adec28d047d9"
+              },
+              {
+                "target": "ACCEPT",
+                "out": "br-2709938b2b22",
+                "ctstate": "RELATED,ESTABLISHED"
+              },
+              {
+                "target": "DOCKER",
+                "out": "br-2709938b2b22"
+              },
+              {
+                "target": "ACCEPT",
+                "in": "br-2709938b2b22",
+                "out": "!br-2709938b2b22"
+              },
+              {
+                "target": "ACCEPT",
+                "in": "br-2709938b2b22",
+                "out": "br-2709938b2b22"
+              }
+            ]
+          },
+          "OUTPUT": {
+            "policy": "ACCEPT",
+            "rules": []
+          },
+          "DOCKER": {
+            "rules": [
+              {
+                "target": "ACCEPT",
+                "d": "172.17.0.2/32",
+                "in": "!docker0",
+                "out": "docker0",
+                "protocol": "tcp",
+                "dport": "5900"
+              },
+              {
+                "target": "ACCEPT",
+                "d": "172.18.0.2/32",
+                "in": "!br-2709938b2b22",
+                "out": "br-2709938b2b22",
+                "protocol": "tcp",
+                "dport": "7000"
+              },
+              {
+                "target": "ACCEPT",
+                "d": "172.19.0.2/32",
+                "in": "!br-5314f0135825",
+                "out": "br-5314f0135825",
+                "protocol": "tcp",
+                "dport": "5432"
+              },
+              {
+                "target": "ACCEPT",
+                "d": "172.19.0.3/32",
+                "in": "!br-5314f0135825",
+                "out": "br-5314f0135825",
+                "protocol": "tcp",
+                "dport": "11000"
+              }
+            ]
+          },
+          "DOCKER-ISOLATION-STAGE-1": {
+            "rules": [
+              {
+                "target": "DOCKER-ISOLATION-STAGE-2",
+                "in": "br-5314f0135825",
+                "out": "!br-5314f0135825"
+              },
+              {
+                "target": "DOCKER-ISOLATION-STAGE-2",
+                "in": "docker0",
+                "out": "!docker0"
+              },
+              {
+                "target": "DOCKER-ISOLATION-STAGE-2",
+                "in": "br-adec28d047d9",
+                "out": "!br-adec28d047d9"
+              },
+              {
+                "target": "DOCKER-ISOLATION-STAGE-2",
+                "in": "br-2709938b2b22",
+                "out": "!br-2709938b2b22"
+              },
+              {
+                "target": "RETURN"
+              }
+            ]
+          },
+          "DOCKER-ISOLATION-STAGE-2": {
+            "rules": [
+              {
+                "target": "DROP",
+                "out": "br-5314f0135825"
+              },
+              {
+                "target": "DROP",
+                "out": "docker0"
+              },
+              {
+                "target": "DROP",
+                "out": "br-adec28d047d9"
+              },
+              {
+                "target": "DROP",
+                "out": "br-2709938b2b22"
+              },
+              {
+                "target": "RETURN"
+              }
+            ]
+          },
+          "DOCKER-USER": {
+            "rules": [
+              {
+                "target": "RETURN"
+              }
+            ]
+          }
+        }
+      },
+      "nat": {
+        "chains": {
+          "PREROUTING": {
+            "policy": "ACCEPT",
+            "rules": [
+              {
+                "target": "DOCKER",
+                "addrtype": "LOCAL"
+              }
+            ]
+          },
+          "INPUT": {
+            "policy": "ACCEPT",
+            "rules": []
+          },
+          "OUTPUT": {
+            "policy": "ACCEPT",
+            "rules": [
+              {
+                "target": "DOCKER",
+                "d": "!127.0.0.0/8",
+                "addrtype": "LOCAL"
+              }
+            ]
+          },
+          "POSTROUTING": {
+            "policy": "ACCEPT",
+            "rules": [
+              {
+                "target": "MASQUERADE",
+                "s": "172.19.0.0/16",
+                "o": "!br-5314f0135825"
+              },
+              {
+                "target": "MASQUERADE",
+                "s": "172.17.0.0/16",
+                "o": "!docker0"
+              },
+              {
+                "target": "MASQUERADE",
+                "s": "172.20.0.0/16",
+                "o": "!br-adec28d047d9"
+              },
+              {
+                "target": "MASQUERADE",
+                "s": "172.18.0.0/16",
+                "o": "!br-2709938b2b22"
+              },
+              {
+                "target": "MASQUERADE",
+                "s": "172.17.0.2/32",
+                "d": "172.17.0.2/32",
+                "protocol": "tcp",
+                "dport": "5900"
+              },
+              {
+                "target": "MASQUERADE",
+                "s": "172.18.0.2/32",
+                "d": "172.18.0.2/32",
+                "protocol": "tcp",
+                "dport": "7000"
+              },
+              {
+                "target": "MASQUERADE",
+                "s": "172.19.0.2/32",
+                "d": "172.19.0.2/32",
+                "protocol": "tcp",
+                "dport": "5432"
+              },
+              {
+                "target": "MASQUERADE",
+                "s": "172.19.0.3/32",
+                "d": "172.19.0.3/32",
+                "protocol": "tcp",
+                "dport": "11000"
+              }
+            ]
+          },
+          "DOCKER": {
+            "rules": [
+              {
+                "target": "RETURN",
+                "i": "br-5314f0135825"
+              },
+              {
+                "target": "RETURN",
+                "i": "docker0"
+              },
+              {
+                "target": "RETURN",
+                "i": "br-adec28d047d9"
+              },
+              {
+                "target": "RETURN",
+                "i": "br-2709938b2b22"
+              },
+              {
+                "target": "DNAT",
+                "i": "!docker0",
+                "protocol": "tcp",
+                "dport": "901",
+                "to": "172.17.0.2:5900"
+              },
+              {
+                "target": "DNAT",
+                "i": "!br-2709938b2b22",
+                "protocol": "tcp",
+                "dport": "700",
+                "to": "172.18.0.2:7000"
+              },
+              {
+                "target": "DNAT",
+                "i": "!br-5314f0135825",
+                "protocol": "tcp",
+                "dport": "5432",
+                "to": "172.19.0.2:5432"
+              },
+              {
+                "target": "DNAT",
+                "i": "!br-5314f0135825",
+                "protocol": "tcp",
+                "dport": "112",
+                "to": "172.19.0.3:11000"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "nft": {
+      "tables": {
+        "ip nat": {
+          "chains": {
+            "DOCKER": {
+              "rules": [
+                {
+                  "iifname": "br-5314f0135825",
+                  "return": true
+                },
+                {
+                  "iifname": "docker0",
+                  "return": true
+                },
+                {
+                  "iifname": "br-adec28d047d9",
+                  "return": true
+                },
+                {
+                  "iifname": "br-2709938b2b22",
+                  "return": true
+                },
+                {
+                  "iifname": "!docker0",
+                  "l4proto": "tcp",
+                  "dport": "901",
+                  "dnat": "172.17.0.2:5900"
+                },
+                {
+                  "iifname": "!br-2709938b2b22",
+                  "l4proto": "tcp",
+                  "dport": "700",
+                  "dnat": "172.18.0.2:7000"
+                },
+                {
+                  "iifname": "!br-5314f0135825",
+                  "l4proto": "tcp",
+                  "dport": "5432",
+                  "dnat": "172.19.0.2:5432"
+                },
+                {
+                  "iifname": "!br-5314f0135825",
+                  "l4proto": "tcp",
+                  "dport": "112",
+                  "dnat": "172.19.0.3:11000"
+                }
+              ]
+            },
+            "POSTROUTING": {
+              "rules": [
+                {
+                  "oifname": "!br-5314f0135825",
+                  "saddr": "172.19.0.0/16",
+                  "masquerade": true
+                },
+                {
+                  "oifname": "!docker0",
+                  "saddr": "172.17.0.0/16",
+                  "masquerade": true
+                },
+                {
+                  "oifname": "!br-adec28d047d9",
+                  "saddr": "172.20.0.0/16",
+                  "masquerade": true
+                },
+                {
+                  "oifname": "!br-2709938b2b22",
+                  "saddr": "172.18.0.0/16",
+                  "masquerade": true
+                },
+                {
+                  "l4proto": "tcp",
+                  "saddr": "172.17.0.2",
+                  "daddr": "172.17.0.2",
+                  "dport": "5900",
+                  "masquerade": true
+                },
+                {
+                  "l4proto": "tcp",
+                  "saddr": "172.18.0.2",
+                  "daddr": "172.18.0.2",
+                  "dport": "7000",
+                  "masquerade": true
+                },
+                {
+                  "l4proto": "tcp",
+                  "saddr": "172.19.0.2",
+                  "daddr": "172.19.0.2",
+                  "dport": "5432",
+                  "masquerade": true
+                },
+                {
+                  "l4proto": "tcp",
+                  "saddr": "172.19.0.3",
+                  "daddr": "172.19.0.3",
+                  "dport": "11000",
+                  "masquerade": true
+                }
+              ]
+            },
+            "PREROUTING": {
+              "rules": [
+                {
+                  "jump": "DOCKER"
+                }
+              ]
+            },
+            "OUTPUT": {
+              "rules": [
+                {
+                  "jump": "DOCKER"
+                }
+              ]
+            }
+          }
+        },
+        "ip filter": {
+          "chains": {
+            "DOCKER": {
+              "rules": [
+                {
+                  "iifname": "!docker0",
+                  "oifname": "docker0",
+                  "l4proto": "tcp",
+                  "daddr": "172.17.0.2",
+                  "dport": "5900",
+                  "accept": true
+                },
+                {
+                  "iifname": "!br-2709938b2b22",
+                  "oifname": "br-2709938b2b22",
+                  "l4proto": "tcp",
+                  "daddr": "172.18.0.2

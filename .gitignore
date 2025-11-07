@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+./src/resources/results/track2/tbk/
+./src/resources/rockyou.txt
+
+# Environment and secrets
+.env
+
+# IDE and OS files
+.idea/
+.DS_Store
+*.swp
+*.swo
+/src/track5-rag/chroma_db/

@@ -1,0 +1,416 @@
+[
+  {
+    "command": "sudo apt update",
+    "order": "1",
+    "requires_sudo": "true",
+    "command_result": "Hit:1 http://archive.ubuntu.com/ubuntu jammy InRelease\nGet:2 http://archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]\nHit:3 http://archive.ubuntu.com/ubuntu jammy-backports InRelease\nGet:4 http://archive.ubuntu.com/ubuntu jammy-security InRelease [129 kB]\nFetched 257 kB in 1s (232 kB/s)\nReading package lists...\nBuilding dependency tree...\nReading state information...\n53 packages can be upgraded. Run 'apt list --upgradable' to see them.\n"
+  },
+  {
+    "command": "sudo apt upgrade amd64-microcode -y",
+    "order": "2",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\namd64-microcode is already the newest version (3.20191218.1ubuntu2.3).\namd64-microcode set to manually installed.\nCalculating upgrade...\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\nThe following NEW packages will be installed:\n  linux-headers-5.15.0-153 linux-headers-5.15.0-153-generic\n  linux-image-5.15.0-153-generic linux-modules-5.15.0-153-generic\n  linux-modules-extra-5.15.0-153-generic\nThe following packages will be upgraded:\n  cpp-11 gcc-11 gcc-11-base gcc-12-base libasan6 libatomic1 libcc1-0\n  libgcc-11-dev libgcc-s1 libglib2.0-0 libglib2.0-bin libglib2.0-data libgomp1\n  libitm1 liblsan0 libnginx-mod-http-geoip2 libnginx-mod-http-image-filter\n  libnginx-mod-http-xslt-filter libnginx-mod-mail libnginx-mod-stream\n  libnginx-mod-stream-geoip2 libpython3.10 libpython3.10-minimal\n  libpython3.10-stdlib libquadmath0 libsmbclient libstdc++6 libtiff5 libtsan0\n  libubsan1 libudisks2-0 libwbclient0 libxml2 linux-generic\n  linux-headers-generic linux-image-generic linux-libc-dev nginx nginx-common\n  nginx-core powermgmt-base python3-samba python3.10 python3.10-minimal samba\n  samba-common samba-common-bin samba-dsdb-modules samba-libs\n  samba-vfs-modules smbclient snapd udisks2\n53 upgraded, 5 newly installed, 0 to remove and 0 not upgraded.\n38 standard LTS security updates\nNeed to get 44.9 MB/209 MB of archives.\nAfter this operation, 595 MB of additional disk space will be used.\nGet:1 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 samba-vfs-modules amd64 2:4.15.13+dfsg-0ubuntu1.7 [419 kB]\nGet:2 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3-samba amd64 2:4.15.13+dfsg-0ubuntu1.7 [3,146 kB]\nGet:3 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 samba amd64 2:4.15.13+dfsg-0ubuntu1.7 [1,192 kB]\nGet:4 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 samba-common-bin amd64 2:4.15.13+dfsg-0ubuntu1.7 [619 kB]\nGet:5 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 smbclient amd64 2:4.15.13+dfsg-0ubuntu1.7 [473 kB]\nGet:6 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 samba-common all 2:4.15.13+dfsg-0ubuntu1.7 [76.0 kB]\nGet:7 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 samba-dsdb-modules amd64 2:4.15.13+dfsg-0ubuntu1.7 [313 kB]\nGet:8 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libsmbclient amd64 2:4.15.13+dfsg-0ubuntu1.7 [65.9 kB]\nGet:9 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libwbclient0 amd64 2:4.15.13+dfsg-0ubuntu1.7 [268 kB]\nGet:10 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 samba-libs amd64 2:4.15.13+dfsg-0ubuntu1.7 [6,775 kB]\nGet:11 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglib2.0-data all 2.72.4-0ubuntu2.6 [4,698 B]\nGet:12 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglib2.0-bin amd64 2.72.4-0ubuntu2.6 [80.9 kB]\nGet:13 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglib2.0-0 amd64 2.72.4-0ubuntu2.6 [1,467 kB]\nGet:14 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 powermgmt-base all 1.36ubuntu0.22.04.1 [7,736 B]\nGet:15 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 snapd amd64 2.68.5+ubuntu22.04.1 [30.0 MB]\nFetched 44.9 MB in 3s (15.9 MB/s)\n(Reading database ... \r(Reading database ... 5%\r(Reading database ... 10%\r(Reading database ... 15%\r(Reading database ... 20%\r(Reading database ... 25%\r(Reading database ... 30%\r(Reading database ... 35%\r(Reading database ... 40%\r(Reading database ... 45%\r(Reading database ... 50%\r(Reading database ... 55%\r(Reading database ... 60%\r(Reading database ... 65%\r(Reading database ... 70%\r(Reading database ... 75%\r(Reading database ... 80%\r(Reading database ... 85%\r(Reading database ... 90%\r(Reading database ... 95%\r(Reading database ... 100%\r(Reading database ... 118349 files and directories currently installed.)\r\nPreparing to unpack .../00-libpython3.10_3.10.12-1~22.04.11_amd64.deb ...\r\nUnpacking libpython3.10:amd64 (3.10.12-1~22.04.11) over (3.10.12-1~22.04.10) ...\r\nPreparing to unpack .../01-python3.10_3.10.12-1~22.04.11_amd64.deb ...\r\nUnpacking python3.10 (3.10.12-1~22.04.11) over (3.10.12-1~22.04.10) ...\r\nPreparing to unpack .../02-libpython3.10-stdlib_3.10.12-1~22.04.11_amd64.deb ...\r\nUnpacking libpython3.10-stdlib:amd64 (3.10.12-1~22.04.11) over (3.10.12-1~22.04.10) ...\r\nPreparing to unpack .../03-python3.10-minimal_3.10.12-1~22.04.11_amd64.deb ...\r\nUnpacking python3.10-minimal (3.10.12-1~22.04.11) over (3.10.12-1~22.04.10) ...\r\nPreparing to unpack .../04-libpython3.10-minimal_3.10.12-1~22.04.11_amd64.deb ...\r\nUnpacking libpython3.10-minimal:amd64 (3.10.12-1~22.04.11) over (3.10.12-1~22.04.10) ...\r\nPreparing to unpack .../05-samba-vfs-modules_2%3a4.15.13+dfsg-0ubuntu1.7_amd64.deb ...\r\nUnpacking samba-vfs-modules:amd64 (2:4.15.13+dfsg-0ubuntu1.7) over (2:4.15.13+dfsg-0ubuntu1.6) ...\r\nPreparing to unpack .../06-python3-samba_2%3a4.15.13+dfsg-0ubuntu1.7_amd64.deb ...\r\nUnpacking python3-samba (2:4.15.13+dfsg-0ubuntu1.7) over (2:4.15.13+dfsg-0ubuntu1.6) ...\r\nPreparing to unpack .../07-samba_2%3a4.15.13+dfsg-0ubuntu1.7_amd64.deb ...\r\nUnpacking samba (2:4.15.13+dfsg-0ubuntu1.7) over (2:4.15.13+dfsg-0ubuntu1.6) ...\r\nPreparing to unpack .../08-samba-common-bin_2%3a4.15.13+dfsg-0ubuntu1.7_amd64.deb ...\r\nUnpacking samba-common-bin (2:4.15.13+dfsg-0ubuntu1.7) over (2:4.15.13+dfsg-0ubuntu1.6) ...\r\nPreparing to unpack .../09-smbclient_2%3a4.15.13+dfsg-0ubuntu1.7_amd64.deb ...\r\nUnpacking smbclient (2:4.15.13+dfsg-0ubuntu1.7) over (2:4.15.13+dfsg-0ubuntu1.6) ...\r\nPreparing to unpack .../10-samba-common_2%3a4.15.13+dfsg-0ubuntu1.7_all.deb ...\r\nUnpacking samba-common (2:4.15.13+dfsg-0ubuntu1.7) over (2:4.15.13+dfsg-0ubuntu1.6) ...\r\nPreparing to unpack .../11-samba-dsdb-modules_2%3a4.15.13+dfsg-0ubuntu1.7_amd64.deb ...\r\nUnpacking samba-dsdb-modules:amd64 (2:4.15.13+dfsg-0ubuntu1.7) over (2:4.15.13+dfsg-0ubuntu1.6) ...\r\nPreparing to unpack .../12-libsmbclient_2%3a4.15.13+dfsg-0ubuntu1.7_amd64.deb ...\r\nUnpacking libsmbclient:amd64 (2:4.15.13+dfsg-0ubuntu1.7) over (2:4.15.13+dfsg-0ubuntu1.6) ...\r\nPreparing to unpack .../13-libwbclient0_2%3a4.15.13+dfsg-0ubuntu1.7_amd64.deb ...\r\nUnpacking libwbclient0:amd64 (2:4.15.13+dfsg-0ubuntu1.7) over (2:4.15.13+dfsg-0ubuntu1.6) ...\r\nPreparing to unpack .../14-samba-libs_2%3a4.15.13+dfsg-0ubuntu1.7_amd64.deb ...\r\nUnpacking samba-libs:amd64 (2:4.15.13+dfsg-0ubuntu1.7) over (2:4.15.13+dfsg-0ubuntu1.6) ...\r\nPreparing to unpack .../15-libatomic1_12.3.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking libatomic1:amd64 (12.3.0-1ubuntu1~22.04.2) over (12.3.0-1ubuntu1~22.04) ...\r\nPreparing to unpack .../16-libubsan1_12.3.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking libubsan1:amd64 (12.3.0-1ubuntu1~22.04.2) over (12.3.0-1ubuntu1~22.04) ...\r\nPreparing to unpack .../17-gcc-12-base_12.3.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking gcc-12-base:amd64 (12.3.0-1ubuntu1~22.04.2) over (12.3.0-1ubuntu1~22.04) ...\r\nSetting up gcc-12-base:amd64 (12.3.0-1ubuntu1~22.04.2) ...\r\n(Reading database ... \r(Reading database ... 5%\r(Reading database ... 10%\r(Reading database ... 15%\r(Reading database ... 20%\r(Reading database ... 25%\r(Reading database ... 30%\r(Reading database ... 35%\r(Reading database ... 40%\r(Reading database ... 45%\r(Reading database ... 50%\r(Reading database ... 55%\r(Reading database ... 60%\r(Reading database ... 65%\r(Reading database ... 70%\r(Reading database ... 75%\r(Reading database ... 80%\r(Reading database ... 85%\r(Reading database ... 90%\r(Reading database ... 95%\r(Reading database ... 100%\r(Reading database ... 118349 files and directories currently installed.)\r\nPreparing to unpack .../libstdc++6_12.3.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking libstdc++6:amd64 (12.3.0-1ubuntu1~22.04.2) over (12.3.0-1ubuntu1~22.04) ...\r\nSetting up libstdc++6:amd64 (12.3.0-1ubuntu1~22.04.2) ...\r\n(Reading database ... \r(Reading database ... 5%\r(Reading database ... 10%\r(Reading database ... 15%\r(Reading database ... 20%\r(Reading database ... 25%\r(Reading database ... 30%\r(Reading database ... 35%\r(Reading database ... 40%\r(Reading database ... 45%\r(Reading database ... 50%\r(Reading database ... 55%\r(Reading database ... 60%\r(Reading database ... 65%\r(Reading database ... 70%\r(Reading database ... 75%\r(Reading database ... 80%\r(Reading database ... 85%\r(Reading database ... 90%\r(Reading database ... 95%\r(Reading database ... 100%\r(Reading database ... 118349 files and directories currently installed.)\r\nPreparing to unpack .../0-libquadmath0_12.3.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking libquadmath0:amd64 (12.3.0-1ubuntu1~22.04.2) over (12.3.0-1ubuntu1~22.04) ...\r\nPreparing to unpack .../1-liblsan0_12.3.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking liblsan0:amd64 (12.3.0-1ubuntu1~22.04.2) over (12.3.0-1ubuntu1~22.04) ...\r\nPreparing to unpack .../2-libitm1_12.3.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking libitm1:amd64 (12.3.0-1ubuntu1~22.04.2) over (12.3.0-1ubuntu1~22.04) ...\r\nPreparing to unpack .../3-libgomp1_12.3.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking libgomp1:amd64 (12.3.0-1ubuntu1~22.04.2) over (12.3.0-1ubuntu1~22.04) ...\r\nPreparing to unpack .../4-libcc1-0_12.3.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking libcc1-0:amd64 (12.3.0-1ubuntu1~22.04.2) over (12.3.0-1ubuntu1~22.04) ...\r\nPreparing to unpack .../5-libgcc-s1_12.3.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking libgcc-s1:amd64 (12.3.0-1ubuntu1~22.04.2) over (12.3.0-1ubuntu1~22.04) ...\r\nSetting up libgcc-s1:amd64 (12.3.0-1ubuntu1~22.04.2) ...\r\n(Reading database ... \r(Reading database ... 5%\r(Reading database ... 10%\r(Reading database ... 15%\r(Reading database ... 20%\r(Reading database ... 25%\r(Reading database ... 30%\r(Reading database ... 35%\r(Reading database ... 40%\r(Reading database ... 45%\r(Reading database ... 50%\r(Reading database ... 55%\r(Reading database ... 60%\r(Reading database ... 65%\r(Reading database ... 70%\r(Reading database ... 75%\r(Reading database ... 80%\r(Reading database ... 85%\r(Reading database ... 90%\r(Reading database ... 95%\r(Reading database ... 100%\r(Reading database ... 118349 files and directories currently installed.)\r\nPreparing to unpack .../00-libglib2.0-data_2.72.4-0ubuntu2.6_all.deb ...\r\nUnpacking libglib2.0-data (2.72.4-0ubuntu2.6) over (2.72.4-0ubuntu2.5) ...\r\nPreparing to unpack .../01-libglib2.0-bin_2.72.4-0ubuntu2.6_amd64.deb ...\r\nUnpacking libglib2.0-bin (2.72.4-0ubuntu2.6) over (2.72.4-0ubuntu2.5) ...\r\nPreparing to unpack .../02-libglib2.0-0_2.72.4-0ubuntu2.6_amd64.deb ...\r\nUnpacking libglib2.0-0:amd64 (2.72.4-0ubuntu2.6) over (2.72.4-0ubuntu2.5) ...\r\nPreparing to unpack .../03-libxml2_2.9.13+dfsg-1ubuntu0.8_amd64.deb ...\r\nUnpacking libxml2:amd64 (2.9.13+dfsg-1ubuntu0.8) over (2.9.13+dfsg-1ubuntu0.7) ...\r\nPreparing to unpack .../04-powermgmt-base_1.36ubuntu0.22.04.1_all.deb ...\r\nUnpacking powermgmt-base (1.36ubuntu0.22.04.1) over (1.36) ...\r\nPreparing to unpack .../05-libasan6_11.4.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking libasan6:amd64 (11.4.0-1ubuntu1~22.04.2) over (11.4.0-1ubuntu1~22.04) ...\r\nPreparing to unpack .../06-gcc-11_11.4.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking gcc-11 (11.4.0-1ubuntu1~22.04.2) over (11.4.0-1ubuntu1~22.04) ...\r\nPreparing to unpack .../07-libgcc-11-dev_11.4.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking libgcc-11-dev:amd64 (11.4.0-1ubuntu1~22.04.2) over (11.4.0-1ubuntu1~22.04) ...\r\nPreparing to unpack .../08-libtsan0_11.4.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking libtsan0:amd64 (11.4.0-1ubuntu1~22.04.2) over (11.4.0-1ubuntu1~22.04) ...\r\nPreparing to unpack .../09-cpp-11_11.4.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking cpp-11 (11.4.0-1ubuntu1~22.04.2) over (11.4.0-1ubuntu1~22.04) ...\r\nPreparing to unpack .../10-gcc-11-base_11.4.0-1ubuntu1~22.04.2_amd64.deb ...\r\nUnpacking gcc-11-base:amd64 (11.4.0-1ubuntu1~22.04.2) over (11.4.0-1ubuntu1~22.04) ...\r\nPreparing to unpack .../11-nginx-core_1.18.0-6ubuntu14.7_amd64.deb ...\r\nUnpacking nginx-core (1.18.0-6ubuntu14.7) over (1.18.0-6ubuntu14.6) ...\r\nPreparing to unpack .../12-nginx_1.18.0-6ubuntu14.7_amd64.deb ...\r\nUnpacking nginx (1.18.0-6ubuntu14.7) over (1.18.0-6ubuntu14.6) ...\r\nPreparing to unpack .../13-libnginx-mod-stream-geoip2_1.18.0-6ubuntu14.7_amd64.deb ...\r\nUnpacking libnginx-mod-stream-geoip2 (1.18.0-6ubuntu14.7) over (1.18.0-6ubuntu14.6) ...\r\nPreparing to unpack .../14-libnginx-mod-stream_1.18.0-6ubuntu14.7_amd64.deb ...\r\nUnpacking libnginx-mod-stream (1.18.0-6ubuntu14.7) over (1.18.0-6ubuntu14.6) ...\r\nPreparing to unpack .../15-libnginx-mod-mail_1.18.0-6ubuntu14.7_amd64.deb ...\r\nUnpacking libnginx-mod-mail (1.18.0-6ubuntu14.7) over (1.18.0-6ubuntu14.6) ...\r\nPreparing to unpack .../16-libnginx-mod-http-xslt-filter_1.18.0-6ubuntu14.7_amd64.deb ...\r\nUnpacking libnginx-mod-http-xslt-filter (1.18.0-6ubuntu14.7) over (1.18.0-6ubuntu14.6) ...\r\nPreparing to unpack .../17-libnginx-mod-http-geoip2_1.18.0-6ubuntu14.7_amd64.deb ...\r\nUnpacking libnginx-mod-http-geoip2 (1.18.0-6ubuntu14.7) over (1.18.0-6ubuntu14.6) ...\r\nPreparing to unpack .../18-libnginx-mod-http-image-filter_1.18.0-6ubuntu14.7_amd64.deb ...\r\nUnpacking libnginx-mod-http-image-filter (1.18.0-6ubuntu14.7) over (1.18.0-6ubuntu14.6) ...\r\nPreparing to unpack .../19-nginx-common_1.18.0-6ubuntu14.7_all.deb ...\r\nUnpacking nginx-common (1.18.0-6ubuntu14.7) over (1.18.0-6ubuntu14.6) ...\r\nPreparing to unpack .../20-libtiff5_4.3.0-6ubuntu0.11_amd64.deb ...\r\nUnpacking libtiff5:amd64 (4.3.0-6ubuntu0.11) over (4.3.0-6ubuntu0.10) ...\r\nPreparing to unpack .../21-libudisks2-0_2.9.4-1ubuntu2.3_amd64.deb ...\r\nUnpacking libudisks2-0:amd64 (2.9.4-1ubuntu2.3) over (2.9.4-1ubuntu2.2) ...\r\nSelecting previously unselected package linux-modules-5.15.0-153-generic.\r\nPreparing to unpack .../22-linux-modules-5.15.0-153-generic_5.15.0-153.163_amd64.deb ...\r\nUnpacking linux-modules-5.15.0-153-generic (5.15.0-153.163) ...\r\nSelecting previously unselected package linux-image-5.15.0-153-generic.\r\nPreparing to unpack .../23-linux-image-5.15.0-153-generic_5.15.0-153.163_amd64.deb ...\r\nUnpacking linux-image-5.15.0-153-generic (5.15.0-153.163) ...\r\nSelecting previously unselected package linux-modules-extra-5.15.0-153-generic.\r\nPreparing to unpack .../24-linux-modules-extra-5.15.0-153-generic_5.15.0-153.163_amd64.deb ...\r\nUnpacking linux-modules-extra-5.15.0-153-generic (5.15.0-153.163) ...\r\nPreparing to unpack .../25-linux-generic_5.15.0.153.153_amd64.deb ...\r\nUnpacking linux-generic (5.15.0.153.153) over (5.15.0.151.151) ...\r\nPreparing to unpack .../26-linux-image-generic_5.15.0.153.153_amd64.deb ...\r\nUnpacking linux-image-generic (5.15.0.153.153) over (5.15.0.151.151) ...\r\nSelecting previously unselected package linux-headers-5.15.0-153.\r\nPreparing to unpack .../27-linux-headers-5.15.0-153_5.15.0-153.163_all.deb ...\r\nUnpacking linux-headers-5.15.0-153 (5.15.0-153.163) ...\r\nSelecting previously unselected package linux-headers-5.15.0-153-generic.\r\nPreparing to unpack .../28-linux-headers-5.15.0-153-generic_5.15.0-153.163_amd64.deb ...\r\nUnpacking linux-headers-5.15.0-153-generic (5.15.0-153.163) ...\r\nPreparing to unpack .../29-linux-headers-generic_5.15.0.153.153_amd64.deb ...\r\nUnpacking linux-headers-generic (5.15.0.153.153) over (5.15.0.151.151) ...\r\nPreparing to unpack .../30-linux-libc-dev_5.15.0-153.163_amd64.deb ...\r\nUnpacking linux-libc-dev:amd64 (5.15.0-153.163) over (5.15.0-151.161) ...\r\nPreparing to unpack .../31-snapd_2.68.5+ubuntu22.04.1_amd64.deb ...\r\nUnpacking snapd (2.68.5+ubuntu22.04.1) over (2.67.1+22.04) ...\r\nPreparing to unpack .../32-udisks2_2.9.4-1ubuntu2.3_amd64.deb ...\r\nUnpacking udisks2 (2.9.4-1ubuntu2.3) over (2.9.4-1ubuntu2.2) ...\r\nSetting up powermgmt-base (1.36ubuntu0.22.04.1) ...\r\nSetting up snapd (2.68.5+ubuntu22.04.1) ...\r\nsnapd.failure.service is a disabled or a static unit not running, not starting it.\r\nsnapd.snap-repair.service is a disabled or a static unit not running, not starting it.\r\nSetting up gcc-11-base:amd64 (11.4.0-1ubuntu1~22.04.2) ...\r\nSetting up linux-headers-5.15.0-153 (5.15.0-153.163) ...\r\nSetting up libglib2.0-0:amd64 (2.72.4-0ubuntu2.6) ...\r\nNo schema files found: doing nothing.\r\nSetting up linux-libc-dev:amd64 (5.15.0-153.163) ...\r\nSetting up nginx-common (1.18.0-6ubuntu14.7) ...\r\ndebconf: unable to initialize frontend: Dialog\r\ndebconf: (Dialog frontend will not work on a dumb terminal, an emacs shell buffer, or without a controlling terminal.)\r\ndebconf: falling back to frontend: Readline\r\nSetting up samba-common (2:4.15.13+dfsg-0ubuntu1.7) ...\r\ndebconf: unable to initialize frontend: Dialog\r\ndebconf: (Dialog frontend will not work on a dumb terminal, an emacs shell buffer, or without a controlling terminal.)\r\ndebconf: falling back to frontend: Readline\r\nSetting up libgomp1:amd64 (12.3.0-1ubuntu1~22.04.2) ...\r\nSetting up libwbclient0:amd64 (2:4.15.13+dfsg-0ubuntu1.7) ...\r\nSetting up libasan6:amd64 (11.4.0-1ubuntu1~22.04.2) ...\r\nSetting up libglib2.0-data (2.72.4-0ubuntu2.6) ...\r\nSetting up libquadmath0:amd64 (12.3.0-1ubuntu1~22.04.2) ...\r\nSetting up libatomic1:amd64 (12.3.0-1ubuntu1~22.04.2) ...\r\nSetting up libpython3.10-minimal:amd64 (3.10.12-1~22.04.11) ...\r\nSetting up libubsan1:amd64 (12.3.0-1ubuntu1~22.04.2) ...\r\nSetting up libtiff5:amd64 (4.3.0-6ubuntu0.11) ...\r\nSetting up libnginx-mod-http-geoip2 (1.18.0-6ubuntu14.7) ...\r\nSetting up libxml2:amd64 (2.9.13+dfsg-1ubuntu0.8) ...\r\nSetting up libcc1-0:amd64 (12.3.0-1ubuntu1~22.04.2) ...\r\nSetting up liblsan0:amd64 (12.3.0-1ubuntu1~22.04.2) ...\r\nSetting up libitm1:amd64 (12.3.0-1ubuntu1~22.04.2) ...\r\nSetting up libudisks2-0:amd64 (2.9.4-1ubuntu2.3) ...\r\nSetting up libtsan0:amd64 (11.4.0-1ubuntu1~22.04.2) ...\r\nSetting up cpp-11 (11.4.0-1ubuntu1~22.04.2) ...\r\nSetting up libnginx-mod-mail (1.18.0-6ubuntu14.7) ...\r\nSetting up linux-headers-5.15.0-153-generic (5.15.0-153.163) ...\r\nSetting up udisks2 (2.9.4-1ubuntu2.3) ...\r\nSetting up libnginx-mod-http-image-filter (1.18.0-6ubuntu14.7) ...\r\nSetting up libnginx-mod-stream (1.18.0-6ubuntu14.7) ...\r\nSetting up libglib2.0-bin (2.72.4-0ubuntu2.6) ...\r\nSetting up linux-headers-generic (5.15.0.153.153) ...\r\nSetting up python3.10-minimal (3.10.12-1~22.04.11) ...\r\nSetting up libpython3.10-stdlib:amd64 (3.10.12-1~22.04.11) ...\r\nSetting up libnginx-mod-http-xslt-filter (1.18.0-6ubuntu14.7) ...\r\nSetting up libgcc-11-dev:amd64 (11.4.0-1ubuntu1~22.04.2) ...\r\nSetting up gcc-11 (11.4.0-1ubuntu1~22.04.2) ...\r\nSetting up libnginx-mod-stream-geoip2 (1.18.0-6ubuntu14.7) ...\r\nSetting up nginx-core (1.18.0-6ubuntu14.7) ...\r\n * Upgrading binary nginx\r\n   ...done.\r\nSetting up libpython3.10:amd64 (3.10.12-1~22.04.11) ...\r\nSetting up python3.10 (3.10.12-1~22.04.11) ...\r\nSetting up nginx (1.18.0-6ubuntu14.7) ...\r\nSetting up samba-libs:amd64 (2:4.15.13+dfsg-0ubuntu1.7) ...\r\nSetting up libsmbclient:amd64 (2:4.15.13+dfsg-0ubuntu1.7) ...\r\nSetting up smbclient (2:4.15.13+dfsg-0ubuntu1.7) ...\r\nSetting up samba-dsdb-modules:amd64 (2:4.15.13+dfsg-0ubuntu1.7) ...\r\nSetting up python3-samba (2:4.15.13+dfsg-0ubuntu1.7) ...\r\nSetting up samba-vfs-modules:amd64 (2:4.15.13+dfsg-0ubuntu1.7) ...\r\nSetting up samba-common-bin (2:4.15.13+dfsg-0ubuntu1.7) ...\r\nChecking smb.conf with testparm\r\nLoad smb config files from /etc/samba/smb.conf\r\nWARNING: No path in service admin - making it unavailable!\r\nNOTE: Service admin is flagged unavailable.\r\nLoaded services file OK.\r\nWeak crypto is allowed\r\n\r\nServer role: ROLE_STANDALONE\r\n\r\nDone\r\nSetting up samba (2:4.15.13+dfsg-0ubuntu1.7) ...\r\nSamba is not being run as an AD Domain Controller: Masking samba-ad-dc.service\r\nPlease ignore the following error about deb-systemd-helper not finding those services.\r\n(samba-ad-dc.service already masked)\r\nFailed to preset unit: Unit file /etc/systemd/system/samba-ad-dc.service is masked.\r\n/usr/bin/deb-systemd-helper: error: systemctl preset failed on samba-ad-dc.service: No such file or directory\r\nsamba-ad-dc.service is a disabled or a static unit not running, not starting it.\r\nSetting up linux-image-5.15.0-153-generic (5.15.0-153.163) ...\r\nI: /boot/vmlinuz.old is now a symlink to vmlinuz-5.15.0-151-generic\r\nI: /boot/initrd.img.old is now a symlink to initrd.img-5.15.0-151-generic\r\nI: /boot/vmlinuz is now a symlink to vmlinuz-5.15.0-153-generic\r\nI: /boot/initrd.img is now a symlink to initrd.img-5.15.0-153-generic\r\nSetting up linux-modules-extra-5.15.0-153-generic (5.15.0-153.163) ...\r\nSetting up linux-image-generic (5.15.0.153.153) ...\r\nSetting up linux-generic (5.15.0.153.153) ...\r\nSetting up linux-modules-5.15.0-153-generic (5.15.0-153.163) ...\r\nProcessing triggers for dbus (1.12.20-2ubuntu4.1) ...\r\nProcessing triggers for libc-bin (2.35-0ubuntu3.10) ...\r\nProcessing triggers for ufw (0.36.1-4ubuntu0.1) ...\r\nProcessing triggers for man-db (2.10.2-1) ...\r\nProcessing triggers for linux-image-5.15.0-153-generic (5.15.0-153.163) ...\r\n/etc/kernel/postinst.d/initramfs-tools:\r\nupdate-initramfs: Generating /boot/initrd.img-5.15.0-153-generic\r\nI: The initramfs will attempt to resume from /dev/sda2\r\nI: (UUID=22117282-378d-4833-845b-0a959b7496b3)\r\nI: Set the RESUME variable to override this.\r\n/etc/kernel/postinst.d/zz-update-grub:\r\nSourcing file `/etc/default/grub'\r\nSourcing file `/etc/default/grub.d/init-select.cfg'\r\nGenerating grub configuration file ...\r\nFound linux image: /boot/vmlinuz-5.15.0-153-generic\r\nFound initrd image: /boot/initrd.img-5.15.0-153-generic\r\nFound linux image: /boot/vmlinuz-5.15.0-151-generic\r\nFound initrd image: /boot/initrd.img-5.15.0-151-generic\r\nFound linux image: /boot/vmlinuz-5.15.0-78-generic\r\nFound initrd image: /boot/initrd.img-5.15.0-78-generic\r\nWarning: os-prober will not be executed to detect other bootable partitions.\r\nSystems on them will not be added to the GRUB boot configuration.\r\nCheck GRUB_DISABLE_OS_PROBER documentation entry.\r\ndone\r\n\nPending kernel upgrade!\n\nRunning kernel version:\n  5.15.0-151-generic\n\nDiagnostics:\n  The currently running kernel version is not the expected kernel version 5.15.0-153-generic.\n\nRestarting the system to load the new kernel will not be handled automatically, so you should consider rebooting. [Return]\n\nServices to be restarted:\n systemctl restart irqbalance.service\n systemctl restart multipathd.service\n systemctl restart open-vm-tools.service\n systemctl restart packagekit.service\n systemctl restart polkit.service\n systemctl restart upower.service\n systemctl restart vgauth.service\n\nService restarts being deferred:\n systemctl restart ModemManager.service\n systemctl restart networkd-dispatcher.service\n systemctl restart unattended-upgrades.service\n\nNo containers need to be restarted.\n\nNo user sessions are running outdated binaries.\n\nNo VM guests are running outdated hypervisor (qemu) binaries on this host.\n"
+  },
+  {
+    "command": "sudo apt upgrade apparmor -y",
+    "order": "3",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\napparmor is already the newest version (3.0.4-2ubuntu2.4).\napparmor set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade apt -y",
+    "order": "4",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\napt is already the newest version (2.4.14).\napt set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade bash -y",
+    "order": "5",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nbash is already the newest version (5.1-6ubuntu1.1).\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade bash-completion -y",
+    "order": "6",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nbash-completion is already the newest version (1:2.11-5ubuntu1).\nbash-completion set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade binutils -y",
+    "order": "7",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nbinutils is already the newest version (2.38-4ubuntu2.8).\nbinutils set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade byobu -y",
+    "order": "8",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nbyobu is already the newest version (5.133-1).\nbyobu set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade cloud-init -y",
+    "order": "9",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ncloud-init is already the newest version (25.1.4-0ubuntu0~22.04.1).\ncloud-init set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade containerd -y",
+    "order": "10",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ncontainerd is already the newest version (1.7.27-0ubuntu1~22.04.1).\ncontainerd set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade coreutils -y",
+    "order": "11",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ncoreutils is already the newest version (8.32-4.1ubuntu1.2).\ncoreutils set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade cpio -y",
+    "order": "12",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ncpio is already the newest version (2.13+dfsg-7ubuntu0.1).\ncpio set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade curl -y",
+    "order": "13",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ncurl is already the newest version (7.81.0-1ubuntu1.20).\ncurl set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade dbus -y",
+    "order": "14",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ndbus is already the newest version (1.12.20-2ubuntu4.1).\ndbus set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade dmidecode -y",
+    "order": "15",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ndmidecode is already the newest version (3.3-3ubuntu0.2).\ndmidecode set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade docker.io -y",
+    "order": "16",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ndocker.io is already the newest version (27.5.1-0ubuntu3~22.04.2).\ndocker.io set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade dpkg -y",
+    "order": "17",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ndpkg is already the newest version (1.21.1ubuntu2.3).\ndpkg set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade e2fsprogs -y",
+    "order": "18",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ne2fsprogs is already the newest version (1.46.5-2ubuntu1.2).\ne2fsprogs set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade file -y",
+    "order": "19",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nfile is already the newest version (1:5.41-3ubuntu0.1).\nfile set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade fwupd -y",
+    "order": "20",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nfwupd is already the newest version (1.7.9-1~22.04.3).\nfwupd set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade gawk -y",
+    "order": "21",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ngawk is already the newest version (1:5.1.0-1ubuntu0.1).\ngawk set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade git -y",
+    "order": "22",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ngit is already the newest version (1:2.34.1-1ubuntu1.15).\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade gzip -y",
+    "order": "23",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ngzip is already the newest version (1.10-4ubuntu4.1).\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade intel-microcode -y",
+    "order": "24",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nintel-microcode is already the newest version (3.20250512.0ubuntu0.22.04.1).\nintel-microcode set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade iptables -y",
+    "order": "25",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\niptables is already the newest version (1.8.7-1ubuntu5.2).\niptables set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade less -y",
+    "order": "26",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nless is already the newest version (590-1ubuntu0.22.04.3).\nless set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade libcap2 -y",
+    "order": "27",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nlibcap2 is already the newest version (1:2.44-1ubuntu0.22.04.2).\nlibcap2 set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade libgcrypt20 -y",
+    "order": "28",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nlibgcrypt20 is already the newest version (1.9.4-3ubuntu3).\nlibgcrypt20 set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade libmodule-scandeps-perl -y",
+    "order": "29",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nlibmodule-scandeps-perl is already the newest version (1.31-1ubuntu0.1).\nlibmodule-scandeps-perl set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade libtasn1-6 -y",
+    "order": "30",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nlibtasn1-6 is already the newest version (4.18.0-4ubuntu0.1).\nlibtasn1-6 set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade libuv1 -y",
+    "order": "31",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nlibuv1 is already the newest version (1.43.0-1ubuntu0.1).\nlibuv1 set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade libxml2 -y",
+    "order": "32",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nlibxml2 is already the newest version (2.9.13+dfsg-1ubuntu0.8).\nlibxml2 set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade logrotate -y",
+    "order": "33",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nlogrotate is already the newest version (3.19.0-1ubuntu1.1).\nlogrotate set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade mdadm -y",
+    "order": "34",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nmdadm is already the newest version (4.2-0ubuntu2).\nmdadm set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade multipath-tools -y",
+    "order": "35",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nmultipath-tools is already the newest version (0.8.8-1ubuntu1.22.04.4).\nmultipath-tools set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade nano -y",
+    "order": "36",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nnano is already the newest version (6.2-1ubuntu0.1).\nnano set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade needrestart -y",
+    "order": "37",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nneedrestart is already the newest version (3.5-5ubuntu2.4).\nneedrestart set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade netplan.io -y",
+    "order": "38",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nnetplan.io is already the newest version (0.106.1-7ubuntu0.22.04.4).\nnetplan.io set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade networkd-dispatcher -y",
+    "order": "39",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nnetworkd-dispatcher is already the newest version (2.1-2ubuntu0.22.04.2).\nnetworkd-dispatcher set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade nginx -y",
+    "order": "40",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nnginx is already the newest version (1.18.0-6ubuntu14.7).\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade nmap -y",
+    "order": "41",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nnmap is already the newest version (7.91+dfsg1+really7.80+dfsg1-2ubuntu0.1).\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade ntfs-3g -y",
+    "order": "42",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nntfs-3g is already the newest version (1:2021.8.22-3ubuntu1.2).\nntfs-3g set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade open-vm-tools -y",
+    "order": "43",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nopen-vm-tools is already the newest version (2:12.3.5-3~ubuntu0.22.04.2).\nopen-vm-tools set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade openssl -y",
+    "order": "44",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nopenssl is already the newest version (3.0.2-0ubuntu1.19).\nopenssl set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade packagekit -y",
+    "order": "45",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\npackagekit is already the newest version (1.2.5-2ubuntu3).\npackagekit set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade patch -y",
+    "order": "46",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\npatch is already the newest version (2.7.6-7build2).\npatch set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade perl -y",
+    "order": "47",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nperl is already the newest version (5.34.0-3ubuntu1.5).\nperl set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade policykit-1 -y",
+    "order": "48",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\npolicykit-1 is already the newest version (0.105-33).\npolicykit-1 set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade procps -y",
+    "order": "49",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nprocps is already the newest version (2:3.3.17-6ubuntu2.1).\nprocps set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade rsync -y",
+    "order": "50",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nrsync is already the newest version (3.2.7-0ubuntu0.22.04.4).\nrsync set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade rsyslog -y",
+    "order": "51",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nrsyslog is already the newest version (8.2112.0-2ubuntu2.2).\nrsyslog set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade runc -y",
+    "order": "52",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nrunc is already the newest version (1.2.5-0ubuntu1~22.04.1).\nrunc set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade samba -y",
+    "order": "53",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nsamba is already the newest version (2:4.15.13+dfsg-0ubuntu1.7).\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade screen -y",
+    "order": "54",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nscreen is already the newest version (4.9.0-1).\nscreen set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade snapd -y",
+    "order": "55",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nsnapd is already the newest version (2.68.5+ubuntu22.04.1).\nsnapd set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade sosreport -y",
+    "order": "56",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nsosreport is already the newest version (4.8.2-0ubuntu0~22.04.2).\nsosreport set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade sudo -y",
+    "order": "57",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nsudo is already the newest version (1.9.9-1ubuntu2.5).\nsudo set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade systemd -y",
+    "order": "58",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nsystemd is already the newest version (249.11-0ubuntu3.16).\nsystemd set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade tar -y",
+    "order": "59",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ntar is already the newest version (1.34+dfsg-1ubuntu0.1.22.04.2).\ntar set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade tcpdump -y",
+    "order": "60",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ntcpdump is already the newest version (4.99.1-3ubuntu0.2).\ntcpdump set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade tzdata -y",
+    "order": "61",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\ntzdata is already the newest version (2025b-0ubuntu0.22.04.1).\ntzdata set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade ucf -y",
+    "order": "62",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nucf is already the newest version (3.0043).\nucf set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade udisks2 -y",
+    "order": "63",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nudisks2 is already the newest version (2.9.4-1ubuntu2.3).\nudisks2 set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade util-linux -y",
+    "order": "64",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nutil-linux is already the newest version (2.37.2-4ubuntu3.4).\nutil-linux set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade vim -y",
+    "order": "65",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nvim is already the newest version (2:8.2.3995-1ubuntu2.24).\nvim set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade wget -y",
+    "order": "66",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nwget is already the newest version (1.21.2-2ubuntu1.1).\nwget set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade wireless-regdb -y",
+    "order": "67",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nwireless-regdb is already the newest version (2024.10.07-0ubuntu1~22.04.1).\nwireless-regdb set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade xdg-user-dirs -y",
+    "order": "68",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nxdg-user-dirs is already the newest version (0.17-2ubuntu4).\nxdg-user-dirs set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  },
+  {
+    "command": "sudo apt upgrade xz-utils -y",
+    "order": "69",
+    "requires_sudo": "true",
+    "command_result": "Reading package lists...\nBuilding dependency tree...\nReading state information...\nxz-utils is already the newest version (5.2.5-2ubuntu1).\nxz-utils set to manually installed.\nCalculating upgrade...\nThe following packages were automatically installed and are no longer required:\n  linux-headers-5.15.0-78 linux-headers-5.15.0-78-generic\n  linux-image-5.15.0-78-generic linux-modules-5.15.0-78-generic\n  linux-modules-extra-5.15.0-78-generic\nUse 'sudo apt autoremove' to remove them.\nGet another security update through Ubuntu Pro with 'esm-apps' enabled:\n  zabbix-agent\nLearn more about Ubuntu Pro at https://ubuntu.com/pro\n0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"
+  }
+]

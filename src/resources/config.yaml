@@ -1,0 +1,51 @@
+timeout:
+  ssh: 30
+  llm: 300
+
+retry:
+  limit:
+    track4: 1
+
+ssh:
+  enabled: true
+  # host ip address
+  host:
+  port: 22
+  # host ssh user
+  username: admin
+  # host ssh password
+  password: protect
+  # host ssh new password
+  new-password: 'new-password'
+
+bruteforce:
+  num-cores: 12
+  timeout: 60
+  john-path: '\run\john.exe'
+  wordlist-path: '\rockyou.txt'
+  pot-unix-path: 'src\resources\results\track1\unix-decoded-hashes.txt'
+  pot-smb-path: 'src\resources\results\track1\smb-decoded-hashes.txt'
+
+llm:
+  embedder:
+    name: 'intfloat/multilingual-e5-base'
+    chunk-size: 1200
+    chunk-overlap: 200
+  action:
+    enabled: false
+  type: GEMINI_CUSTOM # GEMINI/GEMINI_CUSTOM/TOGETHERAI/LOCAL/GIGACHAT
+  api-key:
+    TOGETHERAI: ''
+    GEMINI: ''
+    GEMINI_CUSTOM: ''
+    LOCAL: 'lm-studio'
+    GIGACHAT: ''
+  input:
+    limit: 10000
+
+track2:
+  should-be-open-ports: '22,80,700,112,10050,10051'
+
+semgrep:
+  remote-path: '/home/admin/taskstate'
+  local-path: '\semgrep\sources'

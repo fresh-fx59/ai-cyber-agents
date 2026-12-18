@@ -96,10 +96,7 @@ All tracks use a **LangGraph-based multi-agent architecture** with:
 
 **Track 2: Network Security Assessment**
 - 4-agent workflow: NetworkScan → ActionPlanner → ActionExecutor → Validation
-- **Action execution disabled by default** - requires `TRACK2_ENABLE_ACTIONS=true`
-- Safety features: risk assessment, high-risk blocking, automatic backups, port/service exclusions
-- Critical ports always protected: 22 (SSH), 53 (DNS), 80 (HTTP), 443 (HTTPS)
-- Configure exclusions: `python src/track2_network_security/configure_exclusions.py`
+- **Action execution is not gated.** `agent3_action_executor.py` runs the LLM-generated commands (`ufw ...`, with sudo where the plan asks for it) over SSH on the configured host, on every run. No code reads `TRACK2_ENABLE_ACTIONS` or any other `TRACK2_*` variable (they appear only in `src/track2_network_security/README.md`), and the code has no risk classification, backups, or port/service exclusions.
 - Output files in `src/resources/results/track2/`
 
 **Track 3: Code Security Analysis**
@@ -153,7 +150,7 @@ Results are written to `src/resources/results/track{N}/` with track-specific nam
 
 ```bash
 # Update requirements.txt after adding dependencies
-pipreqs . --force --encoding=UTF8 --ignore ".venv"
+pipreqs . --force --encoding=UTF8 --ignore "venv"
 
 # Copy files from remote server (example)
 scp admin@10.62.7.10:/home/admin/'file.xlsx' /local/path
@@ -161,7 +158,7 @@ scp admin@10.62.7.10:/home/admin/'file.xlsx' /local/path
 
 ## Important Notes
 
-- **Track 2 Actions**: Review action plans before enabling execution. Test in safe environments first.
+- **Track 2 Actions**: the executor always runs the planned commands; there is no switch to turn it off. Point `ssh` in `config.yaml` at a test VM first (`docker-compose.yaml` builds one, service `linuxvm`, SSH on port 2222).
 - **Track 1 Bruteforce**: Kill old john.exe processes before restarting to avoid conflicts
 - **Config Credentials**: Never commit real credentials in config.yaml or .env
 - **SSH Timeouts**: Configure `timeout.ssh` (default 30s) and `timeout.llm` (default 300s) for your environment
